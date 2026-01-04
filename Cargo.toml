@@ -1,0 +1,14 @@
+[package]
+name = "zunei"
+version = "0.1.0"
+edition = "2024"
+author = "Morphy Moretti"
+
+[dependencies]
+arboard = "3.6.1"
+chrono = "0.4.42"
+crossbeam-channel = "0.5.15"
+image = "0.25.9"
+notify-rust = "4.11.7"
+rayon = "1.11.0"
+screenshots = "0.8.10"
