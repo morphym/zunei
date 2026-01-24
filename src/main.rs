@@ -111,8 +111,8 @@ fn deterministic_upscale(input: &RgbaImage) -> RgbaImage {
 // --- MAIN EXECUTION ---
 fn main() {
     let timestamp = Local::now().format("%Y-%m-%d_%H-%M-%S");
-    let raw_filename = format!("/home/princee/Pictures/Screenshots/capture_{}_raw.png", timestamp);
-    let final_filename = format!("/home/princee/Pictures/Screenshots/capture_{}_upscaled.png", timestamp);
+    let raw_filename = format!("capture_{}_raw.png", timestamp);
+    let final_filename = format!("capture_{}_upscaled.png", timestamp);
 
     // capture
     println!("zunei");
