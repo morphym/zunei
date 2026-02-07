@@ -2,14 +2,15 @@
 name = "zunei"
 version = "0.1.0"
 edition = "2024"
-author = "Morphy Moretti"
-
+authors = ["@morphym"]
+description = "A mathematical high performant- screen capture. written in rust"
+license = "MIT"
+repository = "https://github.com/morphym/zunei"
 [dependencies]
 arboard = "3.6.1"
 chrono = "0.4.42"
 crossbeam-channel = "0.5.15"
-eframe = "0.33.3"
-egui = "0.33.3"
+
 image = "0.25.9"
 notify-rust = "4.11.7"
 rayon = "1.11.0"
